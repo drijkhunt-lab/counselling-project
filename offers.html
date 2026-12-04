@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Offers | Top Immigration</title>
+    <link rel="stylesheet" href="offers.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>Top Immigration</h2>
+        <p>Loading offers...</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">TOP <span>IMMIGRATION</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="counselling.html">Counselling</a></li>
+                <li><a href="offers.html" class="active">Offers</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html" class="account-btn">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="offer-hero">
+        <div class="hero-content">
+            <p class="small-title">STUDY ABROAD OPPORTUNITIES</p>
+            <h1>Explore Our Course Offers</h1>
+            <p>
+                Discover study programmes, explore destinations and find
+                an option that matches your education goals.
+            </p>
+            <a href="#offers" class="main-btn">Explore Offers</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+        <h2>Find the Right Course for Your Future</h2>
+        <p>
+            Explore sample study programmes in popular international
+            destinations. Contact our counselling team for guidance
+            about eligibility, admission requirements and fees.
+        </p>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers-section" id="offers">
+
+        <div class="section-heading">
+            <p>OUR PROGRAMMES</p>
+            <h2>Popular Course Offers</h2>
+        </div>
+
+        <!-- Country Filters -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Courses</button>
+            <button class="filter-btn" data-filter="uk">UK</button>
+            <button class="filter-btn" data-filter="usa">USA</button>
+            <button class="filter-btn" data-filter="canada">Canada</button>
+            <button class="filter-btn" data-filter="australia">Australia</button>
+        </div>
+
+        <!-- Course Cards -->
+        <div class="offer-grid">
+
+            <div class="offer-card" data-country="uk">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="United Kingdom">
+                <div class="offer-info">
+                    <span class="country-tag">UNITED KINGDOM</span>
+                    <h3>Business Management</h3>
+                    <p>Explore business, management and leadership studies.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 1–2 Years</p>
+                        <p><strong>Sample fee:</strong> £12,000–£18,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="Business Management - UK">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card" data-country="usa">
+                <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=800&q=80" alt="United States">
+                <div class="offer-info">
+                    <span class="country-tag">UNITED STATES</span>
+                    <h3>Computer Science</h3>
+                    <p>Learn programming, software and modern technology.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 2 Years</p>
+                        <p><strong>Sample fee:</strong> $20,000–$35,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="Computer Science - USA">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card" data-country="canada">
+                <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=800&q=80" alt="Canada">
+                <div class="offer-info">
+                    <span class="country-tag">CANADA</span>
+                    <h3>Hospitality Management</h3>
+                    <p>Build knowledge in tourism and hospitality services.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 1–2 Years</p>
+                        <p><strong>Sample fee:</strong> CAD 15,000–22,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="Hospitality Management - Canada">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card" data-country="australia">
+                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80" alt="Australia">
+                <div class="offer-info">
+                    <span class="country-tag">AUSTRALIA</span>
+                    <h3>Information Technology</h3>
+                    <p>Explore IT systems, software and digital solutions.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 1–2 Years</p>
+                        <p><strong>Sample fee:</strong> AUD 25,000–38,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="Information Technology - Australia">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card" data-country="uk">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="University campus">
+                <div class="offer-info">
+                    <span class="country-tag">UNITED KINGDOM</span>
+                    <h3>International Marketing</h3>
+                    <p>Study marketing strategy, branding and global business.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 1 Year</p>
+                        <p><strong>Sample fee:</strong> £13,000–£19,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="International Marketing - UK">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card" data-country="canada">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80" alt="College campus">
+                <div class="offer-info">
+                    <span class="country-tag">CANADA</span>
+                    <h3>Business Administration</h3>
+                    <p>Develop practical knowledge in business operations.</p>
+                    <div class="course-details">
+                        <p><strong>Duration:</strong> 1–2 Years</p>
+                        <p><strong>Sample fee:</strong> CAD 14,000–20,000/year</p>
+                    </div>
+                    <a href="#enquiry" class="offer-btn" data-course="Business Administration - Canada">Enquire Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="disclaimer">
+            Note: All programmes, fees and durations shown are illustrative examples only.
+            Actual fees, eligibility, scholarships and admission availability vary by institution
+            and intake. Confirm details directly with the institution before applying.
+        </p>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits-section">
+        <div class="section-heading">
+            <p>WHY CHOOSE US</p>
+            <h2>How We Can Help</h2>
+        </div>
+
+        <div class="benefit-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🎓</div>
+                <h3>Course Guidance</h3>
+                <p>Understand course options based on your academic background.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🌍</div>
+                <h3>Country Guidance</h3>
+                <p>Compare study destinations and their requirements.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">📄</div>
+                <h3>Application Support</h3>
+                <p>Get guidance about documents and application steps.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form -->
+    <section class="enquiry-section" id="enquiry">
+        <div class="enquiry-container">
+
+            <div class="enquiry-text">
+                <p class="small-title">START YOUR JOURNEY</p>
+                <h2>Request Course Information</h2>
+                <p>
+                    Submit your details and preferred course. Our demo form
+                    will check your information in the browser.
+                </p>
+            </div>
+
+            <form id="offer-form" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                    <small id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel" id="phone" maxlength="10" placeholder="10-digit mobile number">
+                    <small id="phone-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Preferred Country</label>
+                    <select id="country">
+                        <option value="">Select Country</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="USA">United States</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Australia">Australia</option>
+                    </select>
+                    <small id="country-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Preferred Course</label>
+                    <input type="text" id="course" placeholder="Enter your preferred course">
+                    <small id="course-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="qualification">Your Qualification</label>
+                    <select id="qualification">
+                        <option value="">Select Qualification</option>
+                        <option value="10th">10th</option>
+                        <option value="12th">12th</option>
+                        <option value="Diploma">Diploma</option>
+                        <option value="Bachelor Degree">Bachelor Degree</option>
+                        <option value="Master Degree">Master Degree</option>
+                    </select>
+                    <small id="qualification-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Write your enquiry"></textarea>
+                    <small id="message-error"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Enquiry</button>
+
+                <p id="success-message"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h2>TOP IMMIGRATION</h2>
+                <p>Smart Career Guidance & Counselling System</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="counselling.html">Counselling</a>
+                <a href="offers.html">Course Offers</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© <span id="year"></span> Top Immigration. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="offers.js"></script>
+</body>
+</html>

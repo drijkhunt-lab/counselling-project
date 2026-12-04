@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    color: #071b3a;
+}
+
+/* LOADER */
+
+.loader {
+    position: fixed;
+    inset: 0;
+    background: #071b3a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 9999;
+    transition: 0.5s;
+}
+
+.loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.spinner {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #ffffff55;
+    border-top: 5px solid #ffb703;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #071b3a;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+}
+
+.logo span {
+    color: #ffb703;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffb703;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* ACCOUNT SECTION */
+
+.account-section {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 15px;
+}
+
+.account-box {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #00000015;
+}
+
+.account-box h1 {
+    text-align: center;
+    font-size: 25px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+}
+
+.tab {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    color: #555;
+}
+
+.tab.active {
+    color: #071b3a;
+    border-bottom: 3px solid #ffb703;
+    font-weight: bold;
+}
+
+form h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    border-color: #ffb703;
+}
+
+.form-group small {
+    display: block;
+    color: #e63946;
+    margin-top: 5px;
+    font-size: 12px;
+    min-height: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+    background: #071b3a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.submit-btn:hover {
+    background: #ffb703;
+    color: #071b3a;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.switch-text a {
+    color: #0077cc;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #071b3a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+@media (max-width: 500px) {
+    .account-box {
+        padding: 25px 18px;
+    }
+
+    .account-box h1 {
+        font-size: 21px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}

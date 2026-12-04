@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Top Immigration</title>
+    <link rel="stylesheet" href="careers.css">
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>TOP IMMIGRATION</h2>
+        <p>Loading Careers...</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                TOP<span>IMMIGRATION</span>
+            </a>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="careers.html" class="active">Careers</a></li>
+                <li><a href="counselling.html">Counselling</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html" class="login-btn">Account</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- CAREER BANNER -->
+    <section class="career-banner">
+        <div class="banner-content">
+            <p>BUILD YOUR FUTURE WITH US</p>
+            <h1>Explore Career Opportunities</h1>
+            <h3>Find Your Passion. Develop Your Skills. Grow With Us.</h3>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Careers
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section">
+        <p class="small-title">CAREER WITH TOP IMMIGRATION</p>
+
+        <h2>Be Part of Our Journey</h2>
+
+        <p>
+            Explore career opportunities in education guidance,
+            student support, marketing and administration.
+            Discover roles that match your interests and skills.
+        </p>
+    </section>
+
+    <!-- CAREER CATEGORIES -->
+    <section class="category-section">
+
+        <div class="section-title">
+            <p>EXPLORE YOUR INTEREST</p>
+            <h2>Career Categories</h2>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <div class="category-icon">🎓</div>
+                <h3>Education Counsellor</h3>
+                <p>Guide students in exploring education options.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">📢</div>
+                <h3>Marketing Executive</h3>
+                <p>Support marketing and student outreach activities.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3>IT & Web Development</h3>
+                <p>Work on website development and digital solutions.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">📋</div>
+                <h3>Office Administrator</h3>
+                <p>Support office operations and documentation.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JOB OPPORTUNITIES -->
+    <section class="jobs-section">
+
+        <div class="section-title">
+            <p>FIND YOUR ROLE</p>
+            <h2>Explore Job Opportunities</h2>
+        </div>
+
+        <div class="job-container">
+
+            <div class="job-card">
+                <div class="job-info">
+                    <span class="job-tag">Education</span>
+                    <h3>Education Counsellor</h3>
+                    <p>Help students understand courses and overseas study options.</p>
+
+                    <div class="job-details">
+                        <span>📍 Office Based</span>
+                        <span>💼 Full Time</span>
+                    </div>
+                </div>
+
+                <button class="apply-btn" data-job="Education Counsellor">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <div class="job-info">
+                    <span class="job-tag">Marketing</span>
+                    <h3>Marketing Executive</h3>
+                    <p>Assist with digital marketing and student communication.</p>
+
+                    <div class="job-details">
+                        <span>📍 Office Based</span>
+                        <span>💼 Full Time</span>
+                    </div>
+                </div>
+
+                <button class="apply-btn" data-job="Marketing Executive">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <div class="job-info">
+                    <span class="job-tag">Technology</span>
+                    <h3>Web Developer</h3>
+                    <p>Help develop and maintain website features and pages.</p>
+
+                    <div class="job-details">
+                        <span>📍 Flexible</span>
+                        <span>💼 Full Time</span>
+                    </div>
+                </div>
+
+                <button class="apply-btn" data-job="Web Developer">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <div class="job-info">
+                    <span class="job-tag">Administration</span>
+                    <h3>Office Administrator</h3>
+                    <p>Manage office records, communication and daily activities.</p>
+
+                    <div class="job-details">
+                        <span>📍 Office Based</span>
+                        <span>💼 Full Time</span>
+                    </div>
+                </div>
+
+                <button class="apply-btn" data-job="Office Administrator">
+                    Apply Now
+                </button>
+            </div>
+
+        </div>
+
+        <p class="demo-note">
+            These are sample job listings for the website project, not verified vacancies.
+        </p>
+
+    </section>
+
+    <!-- APPLICATION FORM -->
+    <section class="application-section" id="application">
+
+        <div class="section-title">
+            <p>JOIN OUR TEAM</p>
+            <h2>Job Application Form</h2>
+        </div>
+
+        <form id="career-form" novalidate>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname"
+                           placeholder="Enter your full name">
+                    <small class="error" id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email">
+                    <small class="error" id="email-error"></small>
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                           placeholder="10-digit mobile number"
+                           maxlength="10">
+                    <small class="error" id="phone-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="position">Position Applying For</label>
+
+                    <select id="position">
+                        <option value="">Select Position</option>
+                        <option>Education Counsellor</option>
+                        <option>Marketing Executive</option>
+                        <option>Web Developer</option>
+                        <option>Office Administrator</option>
+                    </select>
+
+                    <small class="error" id="position-error"></small>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="qualification">Highest Qualification</label>
+
+                <select id="qualification">
+                    <option value="">Select Qualification</option>
+                    <option>10th Pass</option>
+                    <option>12th Pass</option>
+                    <option>Diploma</option>
+                    <option>Graduate</option>
+                    <option>Post Graduate</option>
+                    <option>Other</option>
+                </select>
+
+                <small class="error" id="qualification-error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Why should we consider you?</label>
+
+                <textarea id="message" rows="5"
+                    placeholder="Write a short introduction about yourself..."></textarea>
+
+                <small class="error" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit Application
+            </button>
+
+            <p id="success-message"></p>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h2>TOP IMMIGRATION</h2>
+                <p>Your partner in global education and career guidance.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact Details</h3>
+                <p>Email: info@topimmigration.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Top Immigration. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <script src="careers.js"></script>
+
+</body>
+</html>

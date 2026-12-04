@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Top Immigration</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>TOP IMMIGRATION</h2>
+        <p>Loading Feedback Page...</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">TOP <span>IMMIGRATION</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="counselling.html">Counselling</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="feedback.html" class="active">Feedback</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html" class="account-btn">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="feedback-hero">
+        <div class="hero-content">
+            <p class="small-title">YOUR OPINION MATTERS</p>
+            <h1>Share Your Feedback</h1>
+            <p>
+                Tell us about your experience with Top Immigration.
+                Your feedback helps us improve our services.
+            </p>
+            <a href="#feedback-form-section" class="main-btn">Give Feedback</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+        <h2>We Value Your Feedback</h2>
+        <p>
+            Whether you have received counselling, course guidance or
+            application support, share your experience with us.
+        </p>
+    </section>
+
+    <!-- Feedback Benefits -->
+    <section class="benefits-section">
+        <div class="benefit-card">
+            <div class="benefit-icon">💬</div>
+            <h3>Your Opinion</h3>
+            <p>Tell us what you liked and what we can improve.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div class="benefit-icon">⭐</div>
+            <h3>Rate Our Service</h3>
+            <p>Give a rating based on your experience.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div class="benefit-icon">🚀</div>
+            <h3>Help Us Improve</h3>
+            <p>Your suggestions help us improve our services.</p>
+        </div>
+    </section>
+
+    <!-- Feedback Form -->
+    <section class="feedback-section" id="feedback-form-section">
+
+        <div class="feedback-container">
+
+            <div class="feedback-info">
+                <p class="small-title">GET IN TOUCH</p>
+                <h2>We Want to Hear From You</h2>
+                <p>
+                    Please complete the feedback form. Share your honest
+                    experience so we can understand your needs better.
+                </p>
+
+                <div class="info-box">
+                    <span>📚</span>
+                    <div>
+                        <h3>Education Guidance</h3>
+                        <p>Share your course and university guidance experience.</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <span>🌍</span>
+                    <div>
+                        <h3>Study Abroad Support</h3>
+                        <p>Tell us about your study abroad counselling experience.</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <span>🤝</span>
+                    <div>
+                        <h3>Customer Experience</h3>
+                        <p>Help us make our service better.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="feedback-form" novalidate>
+
+                <h2>Feedback Form</h2>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <small id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Which service did you use?</label>
+                    <select id="service">
+                        <option value="">Select Service</option>
+                        <option value="Course Guidance">Course Guidance</option>
+                        <option value="Career Counselling">Career Counselling</option>
+                        <option value="University Guidance">University Guidance</option>
+                        <option value="Admission Support">Admission Support</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small id="service-error"></small>
+                </div>
+
+                <!-- Star Rating -->
+                <div class="form-group">
+                    <label>Rate Your Experience</label>
+
+                    <div class="star-rating" id="star-rating">
+                        <button type="button" class="star" data-rating="1" aria-label="1 star">★</button>
+                        <button type="button" class="star" data-rating="2" aria-label="2 stars">★</button>
+                        <button type="button" class="star" data-rating="3" aria-label="3 stars">★</button>
+                        <button type="button" class="star" data-rating="4" aria-label="4 stars">★</button>
+                        <button type="button" class="star" data-rating="5" aria-label="5 stars">★</button>
+                    </div>
+
+                    <p id="rating-text">Select your rating</p>
+                    <small id="rating-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Your Experience</label>
+                    <select id="experience">
+                        <option value="">Select Experience</option>
+                        <option value="Excellent">Excellent</option>
+                        <option value="Good">Good</option>
+                        <option value="Average">Average</option>
+                        <option value="Poor">Poor</option>
+                    </select>
+                    <small id="experience-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Feedback</label>
+                    <textarea id="message" rows="5"
+                        placeholder="Write your feedback here..."></textarea>
+                    <small id="message-error"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Feedback</button>
+
+                <p id="success-message"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div>
+                <h2>TOP IMMIGRATION</h2>
+                <p>Smart Career Guidance & Counselling System</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="counselling.html">Counselling</a>
+                <a href="offers.html">Course Offers</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© <span id="year"></span> Top Immigration. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="feedback.js"></script>
+</body>
+</html>

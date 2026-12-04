@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Top Immigration</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>TOP IMMIGRATION</h2>
+        <p>Loading Contact Page...</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">TOP <span>IMMIGRATION</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="counselling.html">Counselling</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="account.html" class="account-btn">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="hero-content">
+            <p class="small-title">WE ARE HERE TO HELP</p>
+            <h1>Contact Us</h1>
+            <p>
+                Have questions about studying abroad?
+                Contact our team for career and education guidance.
+            </p>
+            <a href="#contact-form-section" class="main-btn">Send Message</a>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+        <h2>Get in Touch With Us</h2>
+        <p>
+            We welcome your questions about international education,
+            course selection, university admissions and career counselling.
+            Send us a message using the form below.
+        </p>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+
+        <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Our Location</h3>
+            <p>Our office address will be updated here.</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h3>Email Us</h3>
+            <p>info@example.com</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Call Us</h3>
+            <p>+91 XXXXX XXXXX</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">🕒</div>
+            <h3>Working Hours</h3>
+            <p>Monday – Saturday<br>10:00 AM – 6:00 PM</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section" id="contact-form-section">
+
+        <div class="contact-container">
+
+            <div class="contact-text">
+                <p class="small-title">SEND US A MESSAGE</p>
+                <h2>Let's Discuss Your Future</h2>
+
+                <p>
+                    Tell us what you are looking for. Our team can guide
+                    you about courses, study destinations and admission
+                    requirements.
+                </p>
+
+                <div class="contact-point">
+                    <span>🎓</span>
+                    <div>
+                        <h3>Study Abroad Guidance</h3>
+                        <p>Explore international study opportunities.</p>
+                    </div>
+                </div>
+
+                <div class="contact-point">
+                    <span>🌍</span>
+                    <div>
+                        <h3>Career Counselling</h3>
+                        <p>Find courses that match your career goals.</p>
+                    </div>
+                </div>
+
+                <div class="contact-point">
+                    <span>🤝</span>
+                    <div>
+                        <h3>Personal Support</h3>
+                        <p>Get guidance for your education journey.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contact-form" novalidate>
+
+                <h2>Contact Form</h2>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                    <small id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel" id="phone" maxlength="10"
+                        placeholder="Enter 10-digit mobile number">
+                    <small id="phone-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject">
+                        <option value="">Select Subject</option>
+                        <option value="Study Abroad">Study Abroad</option>
+                        <option value="Course Information">Course Information</option>
+                        <option value="Admission Guidance">Admission Guidance</option>
+                        <option value="Career Counselling">Career Counselling</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small id="subject-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5"
+                        placeholder="Write your message here..."></textarea>
+                    <small id="message-error"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+
+                <p id="success-message"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+
+        <div class="section-heading">
+            <p>COMMON QUESTIONS</p>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I study abroad?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        First select your preferred country and course.
+                        Then check admission requirements, prepare documents
+                        and apply to an eligible institution.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I get course guidance?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Yes. You can request guidance about courses,
+                        universities and academic eligibility.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What documents are generally required?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Requirements vary by institution and country.
+                        Common documents may include academic certificates,
+                        passport, English test results and financial evidence.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I contact your team?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        You can use the contact form on this page.
+                        Replace the sample contact details above with
+                        your verified business contact information.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>TOP IMMIGRATION</h2>
+                <p>Smart Career Guidance & Counselling System</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="counselling.html">Counselling</a>
+                <a href="offers.html">Course Offers</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© <span id="year"></span> Top Immigration. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>
